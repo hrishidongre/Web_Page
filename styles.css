@@ -1,0 +1,286 @@
+@import url('https://fonts.googleapis.com/css2?family=Gothic+A1&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Abyssinica+SIL&family=Gothic+A1&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Abyssinica+SIL&family=BIZ+UDPMincho&family=Gothic+A1&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Abyssinica+SIL&family=BIZ+UDPMincho&family=Gothic+A1&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Abyssinica+SIL&family=BIZ+UDPMincho&family=Gothic+A1&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+}
+nav{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    align-items: center;
+    border-radius: 8px;
+    background: rgb(219, 223, 222);
+    box-shadow: 0px 4px 24px 0px rgba(0, 0, 0, 0.16);
+    margin: 24px 180px 0px 180px;
+    padding: 15px 32px;
+}
+#contact {
+    display: none;
+}
+.socialLinks{
+    display: flex;
+    gap: 32px;
+}
+nav p {
+    font-family: Gothic A1;
+    font-size: 17px;
+    font-weight: 400;
+    line-height: 24px;
+    text-align: right;
+    transition: all 0.3s ease;
+}
+.socialLinks p:hover{
+    background-color:rgb(176,179,179) ;
+    cursor: pointer;
+}
+nav h1 {
+    font-family: Abyssinica SIL;
+font-size: 42px;
+font-weight: 400;
+line-height: 42px;
+letter-spacing: -0.04em;
+text-align: center;
+}
+header {
+    padding: 48px;
+    margin-bottom: 48px;
+}
+header h1 {
+    margin-top: 96px;
+    font-family: BIZ UDPMincho;
+    font-size: 120px;
+    font-weight: 400;
+    line-height: 120px;
+    letter-spacing: -0.02em;
+    text-align: center;
+    margin-bottom: 48px;
+}
+header img{
+    border: 1px solid rgba(0, 0, 0, 1);
+    border-radius:22px;
+    /* padding:0 4px; */
+}
+.projects {
+    padding: 48px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 48px;
+}
+.projects h4{
+    font-family: Gothic A1;
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 24px;
+    text-align: left;
+    
+}
+.projects p{
+    font-family: Gothic A1;
+    font-size: 17px;
+    font-weight: 400;
+    line-height: 24px;
+    text-align: left;
+}
+.contact {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.contact h3{
+    margin-top: 96px;
+    text-align: center;
+    font-family: BIZ UDPMincho;
+    font-size: 34px;
+    font-weight: 400;
+    line-height: 40px;
+    letter-spacing: -0.01em;
+    text-align: center;
+}
+.subscribe{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 48px 0;
+    gap: 12px;
+    width: 50%;
+}
+.subscribe input{
+    padding: 12px;
+    width: 60%;
+    font-family: Gothic A1;
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 24px;
+    text-align: left;
+    border: 1px solid rgba(0, 0, 0, 1);
+    border-radius: 8px;
+}
+.subscribe button{
+    font-family: Roboto Mono;
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 24px;
+    text-align: left;
+    background: rgba(25, 51, 45, 1);
+    color: rgba(250, 255, 254, 1);
+    padding: 12px 24px;
+    border-radius: 8px;
+}
+.social{
+    display: flex;
+    justify-content: center;
+    gap: 32px;
+}
+footer{
+    display: flex;
+    padding: 96px 48px 24px 48px;
+    justify-content: space-between;
+}
+footer h3{
+    font-family: BIZ UDPMincho;
+    font-size: 28px;
+    font-weight: 400;
+    line-height: 32px;
+    letter-spacing: -0.01em;
+    text-align: left;
+    color: rgba(0, 0, 0, 0.6);
+}
+
+footer button{
+    font-family: Roboto Mono;
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 24px;
+    text-align: left;
+    color: rgba(0, 0, 0, 1);
+    padding: 12px 24px;
+    border-radius: 8px;
+    border: 1px solid rgba(0, 0, 0, 1);
+    background: white;
+    transition: all 0.3s ease;
+
+}
+
+footer button:hover{
+    background-color: rgb(178, 183, 182);
+    cursor: pointer;
+}
+@media (max-width: 1000px) {
+    nav{
+        margin: 24px 80px 0px 80px;
+        
+    }
+    header h1{
+        margin-top: 32px;
+        font-size: 80px;
+        line-height: 80px;
+        
+
+    }
+    header{
+        margin-bottom:0 ;
+    }
+    .projects{
+        gap: 32px 48px;
+        grid-template-columns: repeat(2,1fr);
+    }
+    .contact h3 {
+        margin-top: 48px;
+    }
+
+}
+@media (max-width: 700px) {
+    nav {
+        display: flex;
+        flex-direction: column;
+    }
+    nav h1 {
+        order: -1;
+    }
+    #social {
+        display: none;
+    }
+    #contact {
+        display: block;
+    }
+    nav p {
+        text-align: center;
+    }
+    .socialLinks {
+        flex-direction: column;
+        gap: 8px;
+    }
+    .subscribe {
+        width: 90%;
+    }
+    .subscribe button {
+        padding: 12px 16px;
+        font-size: 16px;
+    }
+}
+@media (max-width:430px){
+    header h1{
+        margin-top: 0px;
+        padding-top: 12px;
+        padding-bottom:12px ;
+        margin-bottom: 12px;
+        font-size: 60px;
+    
+    }
+    header img{
+        width: 105%;
+        /* padding: 0px 0px 24px 0px; */
+        
+    }
+    .projects{
+        display: grid;
+        grid-template-columns: repeat(1,1fr);
+        padding: 24px;
+
+
+    }
+    .contact h3{
+        margin-top:24px ;
+    }
+    .social img{
+        width: 32.5px;
+        height: 32.5px;
+    }
+    .subscribe{
+        padding: 24px;
+    }
+    .subscribe input{
+        width: 50%;
+    }
+    footer h3{
+        font-size: 14px;
+    }
+    footer button{
+        font-size: 15px;
+        padding:6px 12px;
+    }
+}
+@media (max-width:360px){
+    nav h1{
+        font-size: 30px;
+    }
+    header h1{
+        font-size: 45px;
+    }
+   
+}
+@media (max-width:905px) and (min-width:701px){
+    header h1{
+        padding: 0 24px;
+    }
+    footer{
+        padding: 48px 24px 12px 24px ;
+    }
+    footer input{
+        width: 90%;
+    }
+}
